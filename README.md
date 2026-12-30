@@ -1,61 +1,94 @@
-# Samarth Joshi
+<!-- Profile README for github.com/samarthjoshi56 -->
+<div align="center">
 
-**AI Engineer | Applied AI | Python Backend**
+<img src="https://raw.githubusercontent.com/samarthjoshi56/samarthjoshi56/main/assets/profile-banner.svg" alt="Samarth Joshi — AI Engineer, Applied AI and Python Backend" width="100%" />
 
-I build AI applications and backend systems. My work includes retrieval-augmented generation, machine learning, reinforcement learning, and XR software.
+<p>
+  <a href="https://github.com/samarthjoshi56"><img src="https://img.shields.io/badge/GitHub-samarthjoshi56-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <img src="https://img.shields.io/badge/Focus-Applied%20AI-2563eb?style=for-the-badge" alt="Applied AI" />
+  <img src="https://img.shields.io/badge/Location-India-0f766e?style=for-the-badge" alt="India" />
+</p>
 
-I focus on clear system design, reliable implementation, testing, and measurable evaluation.
+### I build AI applications and backend systems.
+
+RAG · LLM applications · Machine Learning · Reinforcement Learning · Python APIs · XR
+
+</div>
+
+---
 
 ## About
 
-- Electronics and Communication Engineering graduate.
-- Former XR Engineering Intern at **Sony India Software Centre**.
-- Interested in applied AI, LLM systems, machine learning, and Python backend engineering.
-- Comfortable working across application code, APIs, data stores, and system-level debugging.
+I am an Electronics and Communication Engineering graduate and a former **XR Engineering Intern at Sony India Software Centre**.
 
-## Featured projects
+I work across AI application development, backend engineering, retrieval systems, machine learning, and system-level debugging. I value clear architecture, reliable implementation, useful tests, and measurable evaluation.
 
-### [Warehouse Storage Optimisation Simulator](https://github.com/samarthjoshi56/Warehouse)
+- **Core direction:** Applied AI and AI engineering
+- **Backend:** Python, FastAPI, REST APIs, SQL
+- **AI systems:** RAG, embeddings, vector search, LangChain, LangGraph
+- **Engineering interests:** Reinforcement learning, optimisation, XR, developer tools
 
-A stack-based warehouse simulator for studying item placement, retrieval, and reshuffling.
+## Featured work
 
-- Implements a simulator with event handling, temporary storage, and automated tests.
-- Compares five heuristic policies with a masked Double DQN pipeline.
-- Includes training, held-out evaluation, statistical reporting, and a Gradio interface.
-- Documents evaluation limits. The initial DQN results did not outperform the heuristic baselines.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Stack:** Python, PyTorch, reinforcement learning, Gradio, pytest.
+### [Warehouse Storage Optimisation](https://github.com/samarthjoshi56/Warehouse)
+
+A warehouse simulator for item placement, retrieval, and reshuffling.
+
+- Heuristic policies and masked Double DQN pipeline
+- Training and held-out evaluation
+- Statistical reports and Gradio interface
+
+**Python · PyTorch · RL · Gradio**
+
+</td>
+<td width="50%" valign="top">
 
 ### [Enterprise RAG](https://github.com/samarthjoshi56/Enterprise_rag)
 
-A modular backend for document ingestion, retrieval, and question-answering workflows.
+A modular document ingestion and retrieval platform.
 
-- Uses FastAPI with PostgreSQL, Qdrant, and Redis.
-- Includes document ingestion, embeddings, and hybrid retrieval.
-- Provides verification workflows for advanced RAG methods with LangChain and LangGraph.
-- Includes a Text-to-SQL workflow with a human approval step.
+- Document ingestion and embeddings
+- Hybrid retrieval with Qdrant and PostgreSQL
+- Advanced RAG workflow experiments
+- Text-to-SQL with human approval
 
-**Stack:** Python, FastAPI, PostgreSQL, Qdrant, Redis, LangChain, LangGraph.
+**FastAPI · PostgreSQL · Qdrant · Redis**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### [CargoFlow](https://github.com/samarthjoshi56/CargoFlow)
 
-A FastAPI backend for container-terminal operations.
+A backend foundation for container-terminal operations.
 
-- Uses a layered API and service architecture with SQLAlchemy.
-- Implements user registration, authentication, and JWT access tokens.
-- Includes database migrations, automated tests, Docker, and GitHub Actions.
-- The current release is a backend foundation. Yard operations and optimisation remain planned work.
+- Layered API and service architecture
+- Authentication with JWT
+- Migrations, tests, Docker, and CI
 
-**Stack:** Python, FastAPI, SQLAlchemy, SQLite, Alembic, Docker.
+**FastAPI · SQLAlchemy · Alembic · Docker**
+
+</td>
+<td width="50%" valign="top">
 
 ### [TensorTonic Solutions](https://github.com/samarthjoshi56/TensorTonic-Solutions)
 
-Verified implementations of machine learning and deep learning fundamentals.
+Implementations of machine learning and deep learning fundamentals.
 
-- Includes logistic regression, gradient descent, Adam, RMSProp, positional encoding, and related exercises.
-- Implements core operations with NumPy.
+- Logistic regression and gradient descent
+- Adam and RMSProp
+- Positional encoding and core NumPy operations
 
-**Stack:** Python, NumPy, machine learning fundamentals.
+**Python · NumPy · Machine Learning**
+
+</td>
+</tr>
+</table>
 
 ## Experience
 
@@ -66,19 +99,37 @@ Worked with the XR team on VR and AR software.
 
 - Worked across PC streaming and Android headset-client components for ALVR.
 - Worked with FFmpeg, hardware video encoding, UDP transport, and media decoding.
-- Investigated streaming latency and network behaviour with debugging tools such as Wireshark.
+- Investigated streaming latency and network behaviour with tools such as Wireshark.
 - Worked on OpenXR and XR platform engineering tasks.
 
-## Technical skills
+## Technology
 
-| Area | Technologies |
-|---|---|
-| Languages | Python, Java, C, C++, Swift, Rust |
-| AI and ML | PyTorch, TensorFlow, scikit-learn, Hugging Face, ONNX |
-| Generative AI | RAG, LangChain, LangGraph, embeddings, vector search |
-| Backend | FastAPI, Spring Boot, REST APIs, SQLAlchemy, Hibernate |
-| Data stores | PostgreSQL, MySQL, SQLite, Qdrant, Redis |
-| Engineering tools | Git, Linux, Docker, GitHub Actions, Wireshark |
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,swift,rust&theme=dark" alt="Python, Java, C, C++, Swift and Rust" />
+
+**AI / ML and backend**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,fastapi,spring,postgres,mysql,redis,docker&theme=dark" alt="PyTorch, TensorFlow, FastAPI, Spring, PostgreSQL, MySQL, Redis and Docker" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,linux, githubactions,vscode&theme=dark" alt="Git, GitHub, Linux, GitHub Actions and VS Code" />
+
+</div>
+
+## GitHub activity
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=samarthjoshi56&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub profile statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarthjoshi56&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=samarthjoshi56&hide_border=true&theme=transparent" alt="GitHub contribution streak" width="70%" />
+
+</div>
 
 ## Current focus
 
@@ -89,6 +140,10 @@ Worked with the XR team on VR and AR software.
 
 ## Connect
 
-- [GitHub](https://github.com/samarthjoshi56)
+<div align="center">
 
-*Open to AI Engineering, Applied AI, and Python Backend opportunities.*
+<a href="https://github.com/samarthjoshi56"><img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
+
+**Open to AI Engineering, Applied AI, and Python Backend opportunities.**
+
+</div>
