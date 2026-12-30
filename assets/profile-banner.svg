@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d18"/><stop offset="1" stop-color="#172b45"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9fb4d0" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="360" rx="24" fill="url(#bg)"/><rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+<circle cx="1030" cy="115" r="150" fill="#38bdf8" opacity=".07"/><circle cx="1030" cy="115" r="95" fill="none" stroke="#38bdf8" stroke-opacity=".35" stroke-width="1.5"/>
+<path d="M890 270L1020 130L1100 190L1180 90" fill="none" stroke="url(#line)" stroke-width="3" opacity=".7"/>
+<circle cx="1020" cy="130" r="6" fill="#38bdf8"/><circle cx="1100" cy="190" r="6" fill="#a78bfa"/>
+<text x="72" y="95" fill="#93c5fd" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">PORTFOLIO • ENGINEERING • BUILDING</text>
+<text x="68" y="183" fill="#f8fafc" font-family="Arial,sans-serif" font-size="62" font-weight="700">Samarth Joshi</text>
+<text x="72" y="232" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="25">AI Engineer  /  Applied AI  /  Python Backend</text>
+<rect x="72" y="276" width="270" height="4" rx="2" fill="url(#line)"/>
+<text x="72" y="320" fill="#94a3b8" font-family="Arial,sans-serif" font-size="16">Designing, building and evaluating practical software systems.</text>
+</svg>
