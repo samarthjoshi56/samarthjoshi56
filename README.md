@@ -116,7 +116,7 @@ Worked with the XR team on VR and AR software.
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,linux, githubactions,vscode&theme=dark" alt="Git, GitHub, Linux, GitHub Actions and VS Code" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,githubactions,vscode&theme=dark" alt="Git, GitHub, Linux, GitHub Actions and VS Code" />
 
 </div>
 
